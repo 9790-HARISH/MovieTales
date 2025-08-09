@@ -1,0 +1,32 @@
+/* src/components/AddMovie.css */
+.add-movie-container {
+  text-align: center;
+  padding: 20px;
+}
+
+.add-movie-container h2 {
+  margin-bottom: 20px;
+}
+
+.add-movie-container form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.add-movie-container input,
+.add-movie-container textarea {
+  margin: 10px 0;
+  padding: 10px;
+  width: 300px;
+  font-size: 16px;
+}
+
+.add-movie-container button {
+  padding: 10px 20px;
+  background-color: #1e90ff;
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+}
